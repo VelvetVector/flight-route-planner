@@ -1,0 +1,1201 @@
+source,destination,cost,duration_minutes,dep_time,arr_time,next_day
+Goa,Lahore,571,171,15:05,17:56,False
+Lahore,Goa,98,803,03:10,16:33,False
+Lahore,Islamabad,213,672,21:30,08:42,True
+Islamabad,Lahore,115,640,12:30,23:10,False
+Islamabad,Kuala Lumpur,529,640,16:20,03:00,True
+Kuala Lumpur,Islamabad,61,596,21:55,07:51,True
+Kuala Lumpur,Chicago,748,147,17:20,19:47,False
+Chicago,Kuala Lumpur,706,817,10:05,23:42,False
+Chicago,Istanbul,495,330,05:35,11:05,False
+Istanbul,Chicago,789,33,23:20,23:53,False
+Istanbul,Sao Paulo,830,542,05:40,14:42,False
+Sao Paulo,Istanbul,690,138,09:50,12:08,False
+Sao Paulo,Dhaka,673,549,06:10,15:19,False
+Dhaka,Sao Paulo,830,412,05:40,12:32,False
+Dhaka,Colombo,593,827,00:45,14:32,False
+Colombo,Dhaka,550,361,00:05,06:06,False
+Colombo,Taipei,876,401,09:15,15:56,False
+Taipei,Colombo,296,89,18:05,19:34,False
+Taipei,New York,799,117,15:05,17:02,False
+New York,Taipei,595,808,04:10,17:38,False
+New York,Paris,536,705,17:10,04:55,True
+Paris,New York,590,301,19:30,00:31,True
+Paris,Dublin,602,246,23:55,04:01,True
+Dublin,Paris,780,235,09:30,13:25,False
+Dublin,Perth,715,717,11:35,23:32,False
+Perth,Dublin,512,559,03:15,12:34,False
+Perth,Athens,115,260,10:00,14:20,False
+Athens,Perth,617,632,07:45,18:17,False
+Athens,San Francisco,57,255,02:55,07:10,False
+San Francisco,Athens,110,676,07:05,18:21,False
+San Francisco,Rio de Janeiro,388,62,02:40,03:42,False
+Rio de Janeiro,San Francisco,335,273,21:35,02:08,True
+Rio de Janeiro,Lisbon,602,249,04:55,09:04,False
+Lisbon,Rio de Janeiro,640,614,15:15,01:29,True
+Lisbon,Accra,534,833,13:15,03:08,True
+Accra,Lisbon,149,126,21:30,23:36,False
+Accra,Tel Aviv,483,392,13:35,20:07,False
+Tel Aviv,Accra,105,776,21:50,10:46,True
+Tel Aviv,Singapore,150,691,01:30,13:01,False
+Singapore,Tel Aviv,397,775,03:15,16:10,False
+Singapore,Bengaluru,244,226,17:35,21:21,False
+Bengaluru,Singapore,482,173,05:20,08:13,False
+Bengaluru,Bogota,305,503,02:35,10:58,False
+Bogota,Bengaluru,613,857,03:00,17:17,False
+Bogota,Ho Chi Minh City,603,697,00:05,11:42,False
+Ho Chi Minh City,Bogota,292,801,05:30,18:51,False
+Ho Chi Minh City,Copenhagen,542,527,06:30,15:17,False
+Copenhagen,Ho Chi Minh City,218,90,12:00,13:30,False
+Copenhagen,Brisbane,321,429,14:20,21:29,False
+Brisbane,Copenhagen,763,463,23:40,07:23,True
+Brisbane,Ahmedabad,785,707,15:10,02:57,True
+Ahmedabad,Brisbane,353,224,06:00,09:44,False
+Ahmedabad,Mumbai,803,623,17:00,03:23,True
+Mumbai,Ahmedabad,371,795,01:00,14:15,False
+Mumbai,Kyiv,538,628,16:40,03:08,True
+Kyiv,Mumbai,108,191,16:05,19:16,False
+Kyiv,Manila,120,220,19:05,22:45,False
+Manila,Kyiv,290,721,12:05,00:06,True
+Manila,Vienna,302,613,18:45,04:58,True
+Vienna,Manila,684,70,02:30,03:40,False
+Vienna,Alexandria,647,703,18:40,06:23,True
+Alexandria,Vienna,317,353,06:50,12:43,False
+Alexandria,Montreal,371,763,07:20,20:03,False
+Montreal,Alexandria,184,435,21:50,05:05,True
+Montreal,Hong Kong,518,337,10:05,15:42,False
+Hong Kong,Montreal,519,39,19:45,20:24,False
+Hong Kong,Ljubljana,125,132,17:15,19:27,False
+Ljubljana,Hong Kong,321,548,04:25,13:33,False
+Ljubljana,Vancouver,300,100,11:20,13:00,False
+Vancouver,Ljubljana,498,191,17:55,21:06,False
+Vancouver,Helsinki,676,339,20:40,02:19,True
+Helsinki,Vancouver,733,38,17:20,17:58,False
+Helsinki,Shanghai,156,709,04:20,16:09,False
+Shanghai,Helsinki,159,148,23:40,02:08,True
+Shanghai,Warsaw,328,189,09:45,12:54,False
+Warsaw,Shanghai,784,245,10:15,14:20,False
+Warsaw,Boston,699,733,08:40,20:53,False
+Boston,Warsaw,307,530,01:05,09:55,False
+Boston,Mexico City,483,679,08:00,19:19,False
+Mexico City,Boston,391,33,04:50,05:23,False
+Mexico City,Oslo,215,298,23:35,04:33,True
+Oslo,Mexico City,772,594,13:40,23:34,False
+Oslo,Porto,164,39,02:55,03:34,False
+Porto,Oslo,608,182,01:25,04:27,False
+Porto,Frankfurt,615,626,04:30,14:56,False
+Frankfurt,Porto,92,160,09:25,12:05,False
+Frankfurt,Karachi,90,845,11:15,01:20,True
+Karachi,Frankfurt,305,728,21:05,09:13,True
+Karachi,Kathmandu,848,392,17:30,00:02,True
+Kathmandu,Karachi,817,665,04:15,15:20,False
+Kathmandu,Atlanta,869,196,05:30,08:46,False
+Atlanta,Kathmandu,233,55,23:25,00:20,True
+Atlanta,Munich,471,831,21:55,11:46,True
+Munich,Atlanta,304,860,08:10,22:30,False
+Munich,Sydney,768,836,03:30,17:26,False
+Sydney,Munich,531,69,07:15,08:24,False
+Sydney,Berlin,521,866,11:20,01:46,True
+Berlin,Sydney,864,870,07:15,21:45,False
+Berlin,Miami,725,54,06:30,07:24,False
+Miami,Berlin,335,366,02:20,08:26,False
+Miami,Seoul,706,389,16:30,22:59,False
+Seoul,Miami,599,725,10:00,22:05,False
+Seoul,Madrid,317,148,05:45,08:13,False
+Madrid,Seoul,89,301,03:45,08:46,False
+Madrid,Dakar,403,474,23:25,07:19,True
+Dakar,Madrid,670,476,16:05,00:01,True
+Dakar,Moscow,640,424,06:20,13:24,False
+Moscow,Dakar,775,75,13:00,14:15,False
+Moscow,Tashkent,875,562,17:50,03:12,True
+Tashkent,Moscow,809,766,23:50,12:36,True
+Tashkent,Cairo,422,231,13:05,16:56,False
+Cairo,Tashkent,388,710,19:25,07:15,True
+Cairo,Lima,177,709,23:20,11:09,True
+Lima,Cairo,366,549,21:30,06:39,True
+Lima,Pune,462,364,22:20,04:24,True
+Pune,Lima,180,597,06:30,16:27,False
+Pune,Houston,438,710,21:55,09:45,True
+Houston,Pune,680,208,18:20,21:48,False
+Houston,Kuwait City,611,445,00:20,07:45,False
+Kuwait City,Houston,265,323,13:45,19:08,False
+Kuwait City,Nairobi,720,651,10:35,21:26,False
+Nairobi,Kuwait City,502,482,21:15,05:17,True
+Nairobi,Santiago,534,553,23:10,08:23,True
+Santiago,Nairobi,136,704,09:40,21:24,False
+Santiago,Tunis,698,709,19:25,07:14,True
+Tunis,Santiago,888,125,07:50,09:55,False
+Tunis,Baku,280,347,06:10,11:57,False
+Baku,Tunis,97,55,07:35,08:30,False
+Baku,Casablanca,836,655,02:35,13:30,False
+Casablanca,Baku,694,454,18:15,01:49,True
+Casablanca,Jaipur,763,765,12:35,01:20,True
+Jaipur,Casablanca,299,439,04:50,12:09,False
+Jaipur,Rome,55,734,03:30,15:44,False
+Rome,Jaipur,230,254,22:40,02:54,True
+Rome,Edinburgh,101,505,17:15,01:40,True
+Edinburgh,Rome,174,898,14:10,05:08,True
+Edinburgh,Stockholm,525,850,21:40,11:50,True
+Stockholm,Edinburgh,659,602,10:35,20:37,False
+Stockholm,Dubai,884,657,23:40,10:37,True
+Dubai,Stockholm,900,466,17:35,01:21,True
+Dubai,Hanoi,811,192,15:35,18:47,False
+Hanoi,Dubai,819,295,07:50,12:45,False
+Hanoi,Muscat,834,313,16:35,21:48,False
+Muscat,Hanoi,294,671,08:35,19:46,False
+Muscat,Tokyo,780,109,09:15,11:04,False
+Tokyo,Muscat,393,308,10:40,15:48,False
+Tokyo,Toronto,191,112,04:15,06:07,False
+Toronto,Tokyo,760,422,04:55,11:57,False
+Toronto,Hyderabad,115,249,13:30,17:39,False
+Hyderabad,Toronto,605,368,14:30,20:38,False
+Hyderabad,Prague,261,93,13:30,15:03,False
+Prague,Hyderabad,648,818,22:00,11:38,True
+Prague,Barcelona,639,813,12:35,02:08,True
+Barcelona,Prague,410,36,09:30,10:06,False
+Barcelona,Manchester,479,885,17:55,08:40,True
+Manchester,Barcelona,609,782,19:15,08:17,True
+Manchester,Doha,274,529,08:30,17:19,False
+Doha,Manchester,79,527,12:25,21:12,False
+Doha,Los Angeles,745,714,12:55,00:49,True
+Los Angeles,Doha,528,199,04:45,08:04,False
+Los Angeles,Yerevan,77,576,12:45,22:21,False
+Yerevan,Los Angeles,728,607,00:05,10:12,False
+Yerevan,Riyadh,488,688,04:35,16:03,False
+Riyadh,Yerevan,101,216,08:30,12:06,False
+Riyadh,Wellington,266,365,14:25,20:30,False
+Wellington,Riyadh,829,375,12:20,18:35,False
+Wellington,Tbilisi,481,800,08:05,21:25,False
+Tbilisi,Wellington,69,511,23:40,08:11,True
+Tbilisi,Amman,408,83,07:50,09:13,False
+Amman,Tbilisi,849,100,20:00,21:40,False
+Amman,Cape Town,81,802,07:15,20:37,False
+Cape Town,Amman,70,889,19:10,09:59,True
+Cape Town,Milan,179,274,15:50,20:24,False
+Milan,Cape Town,627,147,06:35,09:02,False
+Milan,Krakow,312,746,11:10,23:36,False
+Krakow,Milan,671,650,23:55,10:45,True
+Krakow,Algiers,846,147,05:20,07:47,False
+Algiers,Krakow,642,140,00:20,02:40,False
+Algiers,London,743,619,12:30,22:49,False
+London,Algiers,253,762,02:45,15:27,False
+London,Delhi,900,737,20:15,08:32,True
+Delhi,London,763,134,09:50,12:04,False
+Delhi,Budapest,874,644,03:45,14:29,False
+Budapest,Delhi,92,831,11:40,01:31,True
+Budapest,Bucharest,727,468,11:05,18:53,False
+Bucharest,Budapest,713,548,10:00,19:08,False
+Bucharest,Denver,480,899,15:05,06:04,True
+Denver,Bucharest,420,473,20:35,04:28,True
+Denver,Geneva,206,754,13:10,01:44,True
+Geneva,Denver,584,781,20:20,09:21,True
+Geneva,Seattle,877,660,17:35,04:35,True
+Seattle,Geneva,496,506,23:45,08:11,True
+Seattle,Zagreb,380,304,07:05,12:09,False
+Zagreb,Seattle,511,315,07:35,12:50,False
+Zagreb,Lagos,674,613,21:30,07:43,True
+Lagos,Zagreb,79,374,15:25,21:39,False
+Lagos,Melbourne,549,216,06:25,10:01,False
+Melbourne,Lagos,314,846,10:20,00:26,True
+Melbourne,Johannesburg,768,640,08:40,19:20,False
+Johannesburg,Melbourne,579,40,06:05,06:45,False
+Johannesburg,Amsterdam,787,277,13:35,18:12,False
+Amsterdam,Johannesburg,826,598,07:55,17:53,False
+Amsterdam,Beijing,711,517,22:35,07:12,True
+Beijing,Amsterdam,861,488,00:05,08:13,False
+Beijing,Reykjavik,276,331,12:55,18:26,False
+Reykjavik,Beijing,363,279,21:45,02:24,True
+Reykjavik,Jakarta,534,407,17:40,00:27,True
+Jakarta,Reykjavik,485,382,23:40,06:02,True
+Jakarta,Buenos Aires,410,368,22:35,04:43,True
+Buenos Aires,Jakarta,363,307,08:15,13:22,False
+Buenos Aires,Brussels,788,153,06:25,08:58,False
+Brussels,Buenos Aires,810,152,17:55,20:27,False
+Brussels,Zurich,246,219,06:55,10:34,False
+Zurich,Brussels,333,525,23:45,08:30,True
+Zurich,Sofia,587,808,19:20,08:48,True
+Sofia,Zurich,248,132,09:15,11:27,False
+Sofia,Chennai,233,399,09:00,15:39,False
+Chennai,Sofia,596,755,04:20,16:55,False
+Chennai,Kolkata,105,76,17:20,18:36,False
+Kolkata,Chennai,179,744,20:35,08:59,True
+Kolkata,Dallas,62,135,18:20,20:35,False
+Dallas,Kolkata,540,510,14:25,22:55,False
+Dallas,Bangkok,102,218,08:35,12:13,False
+Bangkok,Dallas,891,146,02:30,04:56,False
+Bangkok,Abu Dhabi,125,533,18:50,03:43,True
+Abu Dhabi,Bangkok,104,732,04:10,16:22,False
+Abu Dhabi,Osaka,626,860,09:05,23:25,False
+Osaka,Abu Dhabi,171,284,17:30,22:14,False
+Osaka,Belgrade,660,650,19:15,06:05,True
+Belgrade,Osaka,585,824,12:35,02:19,True
+Belgrade,Addis Ababa,354,483,18:30,02:33,True
+Addis Ababa,Belgrade,632,342,19:00,00:42,True
+Addis Ababa,Auckland,807,654,03:15,14:09,False
+Auckland,Addis Ababa,266,670,08:50,20:00,False
+Taipei,Dubai,180,620,15:40,02:00,True
+Dubai,Taipei,644,697,05:45,17:22,False
+Taipei,London,951,476,02:35,10:31,False
+London,Taipei,638,386,10:50,17:16,False
+Taipei,Dublin,382,137,13:55,16:12,False
+Dublin,Taipei,550,537,17:00,01:57,True
+Taipei,Berlin,301,495,08:25,16:40,False
+Berlin,Taipei,1047,148,16:00,18:28,False
+Taipei,Seoul,841,703,13:00,00:43,True
+Seoul,Taipei,765,222,19:35,23:17,False
+Taipei,Goa,528,670,06:20,17:30,False
+Goa,Taipei,331,592,14:55,00:47,True
+Taipei,Ljubljana,188,526,20:45,05:31,True
+Ljubljana,Taipei,376,848,09:40,23:48,False
+Taipei,Delhi,823,44,02:15,02:59,False
+Delhi,Taipei,402,891,03:50,18:41,False
+Taipei,Miami,462,882,22:20,13:02,True
+Miami,Taipei,911,551,13:35,22:46,False
+Taipei,Denver,532,513,17:10,01:43,True
+Denver,Taipei,505,422,23:10,06:12,True
+Taipei,Lagos,544,101,10:40,12:21,False
+Lagos,Taipei,891,303,09:55,14:58,False
+Taipei,Kuala Lumpur,947,335,21:35,03:10,True
+Kuala Lumpur,Taipei,782,182,15:25,18:27,False
+Taipei,Montreal,893,370,12:35,18:45,False
+Montreal,Taipei,365,359,18:30,00:29,True
+Taipei,Stockholm,1054,269,01:25,05:54,False
+Stockholm,Taipei,729,792,12:50,02:02,True
+Taipei,Kolkata,967,841,15:00,05:01,True
+Kolkata,Taipei,733,159,03:35,06:14,False
+Taipei,Brussels,821,132,00:55,03:07,False
+Brussels,Taipei,548,177,02:35,05:32,False
+Taipei,Copenhagen,494,830,19:55,09:45,True
+Copenhagen,Taipei,756,437,10:50,18:07,False
+Taipei,Johannesburg,601,576,20:55,06:31,True
+Johannesburg,Taipei,826,807,01:45,15:12,False
+Taipei,Islamabad,437,100,07:55,09:35,False
+Islamabad,Taipei,544,122,20:55,22:57,False
+Taipei,Alexandria,589,132,22:20,00:32,True
+Alexandria,Taipei,263,59,01:20,02:19,False
+Taipei,Toronto,653,397,04:15,10:52,False
+Toronto,Taipei,760,573,21:10,06:43,True
+Taipei,Bucharest,269,204,19:30,22:54,False
+Bucharest,Taipei,872,664,15:45,02:49,True
+Taipei,Nairobi,523,176,20:20,23:16,False
+Nairobi,Taipei,315,500,14:20,22:40,False
+Taipei,Dhaka,689,723,02:35,14:38,False
+Dhaka,Taipei,804,383,20:30,02:53,True
+Taipei,Prague,539,736,09:15,21:31,False
+Prague,Taipei,598,423,07:30,14:33,False
+Taipei,Hanoi,711,615,09:55,20:10,False
+Hanoi,Taipei,274,332,08:00,13:32,False
+Taipei,Bangkok,777,609,19:55,06:04,True
+Bangkok,Taipei,460,538,19:25,04:23,True
+Taipei,Perth,798,254,19:20,23:34,False
+Perth,Taipei,893,724,20:05,08:09,True
+Taipei,Amsterdam,731,672,09:35,20:47,False
+Amsterdam,Taipei,829,64,23:10,00:14,True
+Taipei,Dallas,519,122,23:30,01:32,True
+Dallas,Taipei,322,209,17:25,20:54,False
+Taipei,Kuwait City,702,573,05:20,14:53,False
+Kuwait City,Taipei,694,874,23:25,13:59,True
+Taipei,Osaka,406,853,02:10,16:23,False
+Osaka,Taipei,484,802,17:25,06:47,True
+Taipei,Geneva,1061,122,00:20,02:22,False
+Geneva,Taipei,408,579,11:50,21:29,False
+Taipei,Melbourne,872,796,18:30,07:46,True
+Melbourne,Taipei,893,872,03:50,18:22,False
+Taipei,Amman,544,269,19:40,00:09,True
+Amman,Taipei,787,365,20:05,02:10,True
+Taipei,Warsaw,1130,680,22:20,09:40,True
+Warsaw,Taipei,527,694,04:00,15:34,False
+Taipei,Tel Aviv,613,68,03:05,04:13,False
+Tel Aviv,Taipei,669,270,12:35,17:05,False
+Taipei,Dakar,1012,409,13:45,20:34,False
+Dakar,Taipei,873,790,13:50,03:00,True
+Taipei,Ahmedabad,759,131,08:00,10:11,False
+Ahmedabad,Taipei,540,736,14:35,02:51,True
+Taipei,Paris,471,271,21:25,01:56,True
+Paris,Taipei,893,587,01:30,11:17,False
+Taipei,Helsinki,306,312,14:05,19:17,False
+Helsinki,Taipei,277,708,01:25,13:13,False
+Taipei,Shanghai,467,279,06:05,10:44,False
+Shanghai,Taipei,1116,879,06:45,21:24,False
+Taipei,Karachi,1001,251,10:10,14:21,False
+Karachi,Taipei,661,837,08:10,22:07,False
+Taipei,Atlanta,731,163,05:05,07:48,False
+Atlanta,Taipei,143,706,00:25,12:11,False
+Taipei,Muscat,978,838,18:25,08:23,True
+Muscat,Taipei,363,46,01:10,01:56,False
+Taipei,Vancouver,750,789,03:55,17:04,False
+Vancouver,Taipei,766,95,11:40,13:15,False
+Taipei,Oslo,392,637,16:15,02:52,True
+Oslo,Taipei,360,659,09:35,20:34,False
+Taipei,Boston,112,688,15:30,02:58,True
+Boston,Taipei,807,466,15:55,23:41,False
+Taipei,Sydney,166,484,10:45,18:49,False
+Sydney,Taipei,181,181,08:45,11:46,False
+Taipei,Buenos Aires,929,678,22:25,09:43,True
+Buenos Aires,Taipei,932,420,09:35,16:35,False
+Taipei,Rio de Janeiro,889,547,03:55,13:02,False
+Rio de Janeiro,Taipei,1002,147,23:15,01:42,True
+Taipei,Hong Kong,628,470,13:25,21:15,False
+Hong Kong,Taipei,718,877,13:55,04:32,True
+Taipei,Kyiv,588,127,10:50,12:57,False
+Kyiv,Taipei,511,291,21:35,02:26,True
+Taipei,Hyderabad,186,98,02:30,04:08,False
+Hyderabad,Taipei,1002,128,04:40,06:48,False
+Taipei,Santiago,937,91,17:25,18:56,False
+Santiago,Taipei,385,716,11:50,23:46,False
+Taipei,Zurich,509,798,09:45,23:03,False
+Zurich,Taipei,463,349,18:40,00:29,True
+Taipei,Krakow,454,247,07:05,11:12,False
+Krakow,Taipei,807,388,03:20,09:48,False
+Taipei,Sofia,500,617,17:45,04:02,True
+Sofia,Taipei,1026,658,00:45,11:43,False
+Taipei,Istanbul,1035,703,00:10,11:53,False
+Istanbul,Taipei,927,309,10:25,15:34,False
+Taipei,Mumbai,308,36,18:50,19:26,False
+Mumbai,Taipei,193,440,23:50,07:10,True
+Taipei,Bogota,414,61,06:30,07:31,False
+Bogota,Taipei,688,459,05:25,13:04,False
+Taipei,Wellington,954,349,18:45,00:34,True
+Wellington,Taipei,182,116,05:45,07:41,False
+Taipei,Milan,781,80,08:35,09:55,False
+Milan,Taipei,732,707,19:35,07:22,True
+Taipei,Singapore,439,454,16:05,23:39,False
+Singapore,Taipei,546,383,09:50,16:13,False
+Taipei,Kathmandu,906,724,16:50,04:54,True
+Kathmandu,Taipei,208,345,12:45,18:30,False
+Taipei,Sao Paulo,161,86,09:15,10:41,False
+Sao Paulo,Taipei,320,815,09:25,23:00,False
+Taipei,Los Angeles,311,152,23:30,02:02,True
+Los Angeles,Taipei,376,209,17:55,21:24,False
+Taipei,Seattle,848,265,21:25,01:50,True
+Seattle,Taipei,477,103,13:00,14:43,False
+Taipei,Cairo,289,500,18:30,02:50,True
+Cairo,Taipei,677,617,09:05,19:22,False
+Kuwait City,Miami,382,881,20:05,10:46,True
+Miami,Kuwait City,917,659,12:35,23:34,False
+Kuwait City,Bengaluru,638,624,14:45,01:09,True
+Bengaluru,Kuwait City,406,697,19:35,07:12,True
+Kuwait City,Munich,235,543,14:05,23:08,False
+Munich,Kuwait City,444,860,16:50,07:10,True
+Kuwait City,Berlin,216,206,22:35,02:01,True
+Berlin,Kuwait City,853,479,19:10,03:09,True
+Kuwait City,Colombo,575,402,12:30,19:12,False
+Colombo,Kuwait City,422,823,20:50,10:33,True
+Kuwait City,Hanoi,285,372,03:40,09:52,False
+Hanoi,Kuwait City,590,724,08:55,20:59,False
+Kuwait City,Vancouver,743,702,10:05,21:47,False
+Vancouver,Kuwait City,801,626,11:20,21:46,False
+Kuwait City,Tbilisi,965,701,04:45,16:26,False
+Tbilisi,Kuwait City,294,755,17:30,06:05,True
+Kuwait City,Lagos,1028,688,04:50,16:18,False
+Lagos,Kuwait City,1167,749,02:50,15:19,False
+Kuwait City,New York,743,716,11:00,22:56,False
+New York,Kuwait City,458,401,06:25,13:06,False
+Kuwait City,Abu Dhabi,645,814,07:10,20:44,False
+Abu Dhabi,Kuwait City,280,188,03:40,06:48,False
+Kuwait City,Atlanta,871,819,01:50,15:29,False
+Atlanta,Kuwait City,901,374,19:30,01:44,True
+Kuwait City,Riyadh,308,187,22:45,01:52,True
+Riyadh,Kuwait City,443,858,01:30,15:48,False
+Kuwait City,Athens,863,403,14:45,21:28,False
+Athens,Kuwait City,1049,321,07:40,13:01,False
+Kuwait City,Baku,606,274,06:25,10:59,False
+Baku,Kuwait City,859,724,14:20,02:24,True
+Kuwait City,Kuala Lumpur,698,826,16:30,06:16,True
+Kuala Lumpur,Kuwait City,988,195,19:10,22:25,False
+Kuwait City,Kyiv,349,286,11:40,16:26,False
+Kyiv,Kuwait City,1042,135,03:20,05:35,False
+Kuwait City,Tokyo,913,115,08:35,10:30,False
+Tokyo,Kuwait City,423,555,02:15,11:30,False
+Kuwait City,Dubai,689,866,00:30,14:56,False
+Dubai,Kuwait City,712,84,11:15,12:39,False
+Kuwait City,Boston,324,425,07:00,14:05,False
+Boston,Kuwait City,322,356,04:10,10:06,False
+Kuwait City,Moscow,584,69,22:10,23:19,False
+Moscow,Kuwait City,1012,807,14:45,04:12,True
+Kuwait City,Dakar,140,35,08:15,08:50,False
+Dakar,Kuwait City,483,885,23:45,14:30,True
+Kuwait City,Barcelona,539,570,09:15,18:45,False
+Barcelona,Kuwait City,198,338,07:30,13:08,False
+Kuwait City,Brussels,1096,684,02:05,13:29,False
+Brussels,Kuwait City,835,886,00:50,15:36,False
+Kuwait City,Milan,761,557,22:10,07:27,True
+Milan,Kuwait City,489,328,19:25,00:53,True
+Kuwait City,Belgrade,847,276,05:50,10:26,False
+Belgrade,Kuwait City,405,714,11:05,22:59,False
+Kuwait City,Goa,866,568,16:40,02:08,True
+Goa,Kuwait City,689,50,01:50,02:40,False
+Kuwait City,Bogota,561,426,23:00,06:06,True
+Bogota,Kuwait City,891,395,11:15,17:50,False
+Kuwait City,Sydney,775,780,18:55,07:55,True
+Sydney,Kuwait City,458,804,01:25,14:49,False
+Kuwait City,Muscat,485,589,21:35,07:24,True
+Muscat,Kuwait City,633,742,04:05,16:27,False
+Kuwait City,Lahore,1078,763,01:20,14:03,False
+Lahore,Kuwait City,196,236,01:25,05:21,False
+Kuwait City,Alexandria,780,347,17:35,23:22,False
+Alexandria,Kuwait City,184,289,09:25,14:14,False
+Kuwait City,Amsterdam,267,829,08:05,21:54,False
+Amsterdam,Kuwait City,649,848,12:55,03:03,True
+Kuwait City,Manchester,618,480,05:35,13:35,False
+Manchester,Kuwait City,747,738,16:20,04:38,True
+Kuwait City,Brisbane,351,850,02:30,16:40,False
+Brisbane,Kuwait City,984,646,17:20,04:06,True
+Kuwait City,Amman,195,358,10:50,16:48,False
+Amman,Kuwait City,591,332,19:55,01:27,True
+Kuwait City,Lisbon,447,466,11:35,19:21,False
+Lisbon,Kuwait City,974,73,19:30,20:43,False
+Kuwait City,Tashkent,733,311,02:50,08:01,False
+Tashkent,Kuwait City,651,682,16:55,04:17,True
+Kuwait City,Reykjavik,228,725,04:45,16:50,False
+Reykjavik,Kuwait City,1074,724,01:10,13:14,False
+Kuwait City,Prague,478,98,11:30,13:08,False
+Prague,Kuwait City,161,610,21:35,07:45,True
+Kuwait City,Vienna,657,409,02:45,09:34,False
+Vienna,Kuwait City,779,170,12:25,15:15,False
+Kuwait City,Madrid,462,695,03:00,14:35,False
+Madrid,Kuwait City,495,783,16:30,05:33,True
+Kuwait City,London,304,605,08:55,19:00,False
+London,Kuwait City,415,486,22:35,06:41,True
+Kuwait City,Johannesburg,244,234,02:35,06:29,False
+Johannesburg,Kuwait City,1007,206,02:50,06:16,False
+Kuwait City,Dhaka,554,895,22:05,13:00,True
+Dhaka,Kuwait City,753,593,09:10,19:03,False
+Kuwait City,Buenos Aires,865,758,11:40,00:18,True
+Buenos Aires,Kuwait City,276,259,04:15,08:34,False
+Kuwait City,Montreal,568,839,11:40,01:39,True
+Montreal,Kuwait City,666,616,17:10,03:26,True
+Kuwait City,Toronto,171,656,09:30,20:26,False
+Toronto,Kuwait City,1031,764,16:30,05:14,True
+Kuwait City,Zagreb,763,817,02:10,15:47,False
+Zagreb,Kuwait City,744,354,14:35,20:29,False
+Kuwait City,Frankfurt,755,726,04:40,16:46,False
+Frankfurt,Kuwait City,744,685,04:30,15:55,False
+Kuwait City,Bangkok,169,544,16:10,01:14,True
+Bangkok,Kuwait City,300,341,10:55,16:36,False
+Kuwait City,Denver,669,260,09:05,13:25,False
+Denver,Kuwait City,533,286,08:10,12:56,False
+Kuwait City,Jaipur,633,670,02:40,13:50,False
+Jaipur,Kuwait City,519,686,04:10,15:36,False
+Kuwait City,Mexico City,861,704,18:00,05:44,True
+Mexico City,Kuwait City,120,875,01:50,16:25,False
+Kuwait City,Addis Ababa,775,819,20:15,09:54,True
+Addis Ababa,Kuwait City,848,815,19:50,09:25,True
+Kuwait City,Wellington,838,61,09:50,10:51,False
+Wellington,Kuwait City,669,339,21:30,03:09,True
+Kuwait City,Lima,551,334,22:00,03:34,True
+Lima,Kuwait City,712,191,15:35,18:46,False
+Kuwait City,Algiers,471,238,10:55,14:53,False
+Algiers,Kuwait City,977,356,12:10,18:06,False
+Kuwait City,Tel Aviv,692,808,17:05,06:33,True
+Tel Aviv,Kuwait City,535,356,03:20,09:16,False
+Kuwait City,Oslo,375,490,03:00,11:10,False
+Oslo,Kuwait City,657,327,07:10,12:37,False
+Kuwait City,Chennai,680,863,23:25,13:48,True
+Chennai,Kuwait City,912,224,15:40,19:24,False
+Kuwait City,Hong Kong,717,508,15:00,23:28,False
+Hong Kong,Kuwait City,710,122,14:15,16:17,False
+Kuwait City,Manila,827,250,01:00,05:10,False
+Manila,Kuwait City,796,318,09:40,14:58,False
+Kuwait City,Kolkata,380,38,04:20,04:58,False
+Kolkata,Kuwait City,630,774,11:00,23:54,False
+Kuwait City,Shanghai,393,440,17:15,00:35,True
+Shanghai,Kuwait City,763,401,02:30,09:11,False
+Kuwait City,Dublin,792,546,08:45,17:51,False
+Dublin,Kuwait City,735,726,04:05,16:11,False
+Kuwait City,Rio de Janeiro,605,433,17:25,00:38,True
+Rio de Janeiro,Kuwait City,298,803,19:40,09:03,True
+Kuwait City,Ljubljana,582,441,01:00,08:21,False
+Ljubljana,Kuwait City,950,170,15:40,18:30,False
+Kuwait City,Auckland,465,497,04:25,12:42,False
+Auckland,Kuwait City,459,657,12:45,23:42,False
+Kuwait City,Rome,528,787,16:40,05:47,True
+Rome,Kuwait City,839,575,09:35,19:10,False
+Chennai,Tashkent,372,525,08:40,17:25,False
+Tashkent,Chennai,432,335,09:55,15:30,False
+Chennai,Bengaluru,1006,242,10:35,14:37,False
+Bengaluru,Chennai,763,387,09:05,15:32,False
+Chennai,Los Angeles,1020,617,12:30,22:47,False
+Los Angeles,Chennai,477,868,09:00,23:28,False
+Chennai,Milan,821,324,11:35,16:59,False
+Milan,Chennai,557,701,06:15,17:56,False
+Chennai,Wellington,739,877,17:55,08:32,True
+Wellington,Chennai,245,308,19:55,01:03,True
+Chennai,Muscat,419,630,01:50,12:20,False
+Muscat,Chennai,400,573,01:05,10:38,False
+Chennai,Dallas,629,453,03:50,11:23,False
+Dallas,Chennai,192,819,17:10,06:49,True
+Chennai,Bangkok,961,446,15:50,23:16,False
+Bangkok,Chennai,971,234,10:20,14:14,False
+Chennai,Moscow,155,691,20:45,08:16,True
+Moscow,Chennai,616,267,05:30,09:57,False
+Chennai,Dhaka,248,887,12:35,03:22,True
+Dhaka,Chennai,964,220,01:00,04:40,False
+Chennai,Casablanca,685,335,10:20,15:55,False
+Casablanca,Chennai,984,495,16:35,00:50,True
+Chennai,Lagos,805,167,08:15,11:02,False
+Lagos,Chennai,334,858,05:55,20:13,False
+Chennai,Taipei,844,499,22:10,06:29,True
+Taipei,Chennai,976,44,09:45,10:29,False
+Chennai,Jakarta,923,720,05:45,17:45,False
+Jakarta,Chennai,683,684,16:25,03:49,True
+Chennai,Mexico City,508,118,05:10,07:08,False
+Mexico City,Chennai,508,518,00:20,08:58,False
+Chennai,Warsaw,519,422,08:25,15:27,False
+Warsaw,Chennai,939,339,00:20,05:59,False
+Chennai,Brisbane,538,699,01:50,13:29,False
+Brisbane,Chennai,683,151,05:30,08:01,False
+Chennai,Porto,723,732,22:05,10:17,True
+Porto,Chennai,540,684,19:15,06:39,True
+Chennai,Singapore,430,254,04:35,08:49,False
+Singapore,Chennai,861,795,13:55,03:10,True
+Chennai,Dublin,807,592,21:15,07:07,True
+Dublin,Chennai,344,810,16:35,06:05,True
+Chennai,Tbilisi,955,570,02:45,12:15,False
+Tbilisi,Chennai,393,144,16:15,18:39,False
+Chennai,Ahmedabad,675,616,05:25,15:41,False
+Ahmedabad,Chennai,561,562,21:15,06:37,True
+Chennai,Karachi,897,764,02:40,15:24,False
+Karachi,Chennai,906,486,14:10,22:16,False
+Chennai,Sao Paulo,708,555,18:00,03:15,True
+Sao Paulo,Chennai,680,602,23:00,09:02,True
+Chennai,Berlin,311,435,23:15,06:30,True
+Berlin,Chennai,147,622,13:25,23:47,False
+Chennai,Tokyo,392,747,01:05,13:32,False
+Tokyo,Chennai,228,513,13:10,21:43,False
+Chennai,Kyiv,403,817,11:30,01:07,True
+Kyiv,Chennai,628,489,02:50,10:59,False
+Chennai,Hanoi,670,707,20:25,08:12,True
+Hanoi,Chennai,507,151,12:40,15:11,False
+Chennai,Chicago,909,160,00:00,02:40,False
+Chicago,Chennai,802,335,13:40,19:15,False
+Chennai,Amman,1010,418,07:35,14:33,False
+Amman,Chennai,349,384,06:55,13:19,False
+Chennai,Athens,181,813,21:30,11:03,True
+Athens,Chennai,842,659,07:15,18:14,False
+Chennai,Hyderabad,170,98,14:45,16:23,False
+Hyderabad,Chennai,794,718,07:55,19:53,False
+Chennai,Algiers,685,75,07:40,08:55,False
+Algiers,Chennai,850,252,04:40,08:52,False
+Chennai,Bucharest,583,326,10:45,16:11,False
+Bucharest,Chennai,1005,642,07:20,18:02,False
+Chennai,Amsterdam,992,176,07:30,10:26,False
+Amsterdam,Chennai,362,337,17:45,23:22,False
+Chennai,Ljubljana,447,782,17:35,06:37,True
+Ljubljana,Chennai,597,78,16:25,17:43,False
+Chennai,Denver,685,743,04:20,16:43,False
+Denver,Chennai,513,415,15:15,22:10,False
+Chennai,Frankfurt,433,899,22:10,13:09,True
+Frankfurt,Chennai,553,855,17:30,07:45,True
+Chennai,Krakow,891,456,04:30,12:06,False
+Krakow,Chennai,415,278,10:50,15:28,False
+Chennai,London,699,110,02:40,04:30,False
+London,Chennai,996,771,01:20,14:11,False
+Chennai,Seattle,759,416,02:15,09:11,False
+Seattle,Chennai,1129,853,23:50,14:03,True
+Chennai,Zurich,517,602,06:25,16:27,False
+Zurich,Chennai,173,340,06:55,12:35,False
+Chennai,Kuala Lumpur,1059,150,07:55,10:25,False
+Kuala Lumpur,Chennai,874,648,12:15,23:03,False
+Chennai,Santiago,523,595,12:35,22:30,False
+Santiago,Chennai,897,576,09:20,18:56,False
+Chennai,Yerevan,829,398,14:05,20:43,False
+Yerevan,Chennai,1029,852,10:15,00:27,True
+Chennai,Jaipur,581,409,01:45,08:34,False
+Jaipur,Chennai,883,256,00:20,04:36,False
+Chennai,Tel Aviv,944,596,23:30,09:26,True
+Tel Aviv,Chennai,306,332,10:15,15:47,False
+Chennai,Lima,758,418,15:40,22:38,False
+Lima,Chennai,923,700,08:35,20:15,False
+Chennai,Addis Ababa,958,770,14:10,03:00,True
+Addis Ababa,Chennai,1044,780,05:10,18:10,False
+Chennai,Munich,859,767,05:40,18:27,False
+Munich,Chennai,378,687,01:05,12:32,False
+Chennai,Dakar,758,867,00:30,14:57,False
+Dakar,Chennai,813,170,02:55,05:45,False
+Chennai,Nairobi,170,184,16:35,19:39,False
+Nairobi,Chennai,358,412,21:35,04:27,True
+Chennai,Ho Chi Minh City,328,46,17:30,18:16,False
+Ho Chi Minh City,Chennai,338,42,23:20,00:02,True
+Chennai,Bogota,351,578,16:55,02:33,True
+Bogota,Chennai,581,720,03:05,15:05,False
+Chennai,Doha,325,566,06:45,16:11,False
+Doha,Chennai,489,569,08:30,17:59,False
+Chennai,Tunis,639,110,14:45,16:35,False
+Tunis,Chennai,878,279,09:50,14:29,False
+Chennai,Vancouver,148,877,02:30,17:07,False
+Vancouver,Chennai,718,418,15:00,21:58,False
+Chennai,Budapest,146,682,02:35,13:57,False
+Budapest,Chennai,663,895,18:05,09:00,True
+Chennai,Cape Town,210,570,06:55,16:25,False
+Cape Town,Chennai,674,610,01:05,11:15,False
+Chennai,Montreal,615,730,18:50,07:00,True
+Montreal,Chennai,394,63,00:15,01:18,False
+Chennai,Madrid,400,631,02:20,12:51,False
+Madrid,Chennai,750,196,18:30,21:46,False
+Chennai,Barcelona,772,723,12:55,00:58,True
+Barcelona,Chennai,899,173,16:55,19:48,False
+Chennai,San Francisco,154,384,13:15,19:39,False
+San Francisco,Chennai,301,888,19:45,10:33,True
+Chennai,New York,623,639,00:50,11:29,False
+New York,Chennai,1082,309,15:15,20:24,False
+Chennai,Houston,808,394,13:10,19:44,False
+Houston,Chennai,843,726,02:45,14:51,False
+Chennai,Osaka,993,332,22:05,03:37,True
+Osaka,Chennai,402,114,12:55,14:49,False
+Chennai,Manchester,777,832,23:30,13:22,True
+Manchester,Chennai,473,354,02:00,07:54,False
+Chennai,Cairo,689,345,08:05,13:50,False
+Cairo,Chennai,234,165,13:35,16:20,False
+Chennai,Reykjavik,880,600,13:05,23:05,False
+Reykjavik,Chennai,322,56,17:05,18:01,False
+Addis Ababa,Kuala Lumpur,464,830,12:20,02:10,True
+Kuala Lumpur,Addis Ababa,1055,866,11:05,01:31,True
+Addis Ababa,Kyiv,533,607,05:50,15:57,False
+Kyiv,Addis Ababa,626,816,23:35,13:11,True
+Addis Ababa,Islamabad,488,755,09:55,22:30,False
+Islamabad,Addis Ababa,1097,100,21:35,23:15,False
+Addis Ababa,Frankfurt,853,172,07:20,10:12,False
+Frankfurt,Addis Ababa,423,704,12:05,23:49,False
+Addis Ababa,Krakow,907,489,18:30,02:39,True
+Krakow,Addis Ababa,782,577,17:00,02:37,True
+Addis Ababa,Chicago,692,839,19:50,09:49,True
+Chicago,Addis Ababa,288,117,21:50,23:47,False
+Addis Ababa,Mumbai,242,393,18:50,01:23,True
+Mumbai,Addis Ababa,916,723,10:30,22:33,False
+Addis Ababa,Stockholm,110,138,08:15,10:33,False
+Stockholm,Addis Ababa,1079,552,17:45,02:57,True
+Addis Ababa,Miami,752,734,14:25,02:39,True
+Miami,Addis Ababa,780,430,04:25,11:35,False
+Addis Ababa,Bucharest,597,55,09:30,10:25,False
+Bucharest,Addis Ababa,240,117,11:20,13:17,False
+Addis Ababa,Lahore,621,381,16:35,22:56,False
+Lahore,Addis Ababa,586,386,14:55,21:21,False
+Addis Ababa,Dubai,676,743,02:20,14:43,False
+Dubai,Addis Ababa,937,75,00:25,01:40,False
+Addis Ababa,Cape Town,245,693,23:15,10:48,True
+Cape Town,Addis Ababa,510,558,05:25,14:43,False
+Addis Ababa,Beijing,722,603,07:30,17:33,False
+Beijing,Addis Ababa,333,674,20:50,08:04,True
+Addis Ababa,Lisbon,469,472,23:45,07:37,True
+Lisbon,Addis Ababa,729,232,12:00,15:52,False
+Addis Ababa,Hong Kong,374,751,08:55,21:26,False
+Hong Kong,Addis Ababa,897,858,18:05,08:23,True
+Addis Ababa,Bogota,694,848,11:25,01:33,True
+Bogota,Addis Ababa,576,231,08:50,12:41,False
+Addis Ababa,Paris,750,531,19:30,04:21,True
+Paris,Addis Ababa,751,655,03:25,14:20,False
+Addis Ababa,Wellington,606,390,21:55,04:25,True
+Wellington,Addis Ababa,397,849,21:10,11:19,True
+Addis Ababa,Los Angeles,292,350,09:05,14:55,False
+Los Angeles,Addis Ababa,504,217,16:30,20:07,False
+Addis Ababa,Tbilisi,730,458,18:30,02:08,True
+Tbilisi,Addis Ababa,489,463,20:40,04:23,True
+Addis Ababa,Cairo,798,740,17:10,05:30,True
+Cairo,Addis Ababa,416,531,05:25,14:16,False
+Addis Ababa,Warsaw,538,892,11:00,01:52,True
+Warsaw,Addis Ababa,288,526,12:40,21:26,False
+Addis Ababa,Oslo,971,547,13:50,22:57,False
+Oslo,Addis Ababa,702,533,15:10,00:03,True
+Addis Ababa,Accra,643,114,07:20,09:14,False
+Accra,Addis Ababa,446,63,17:20,18:23,False
+Addis Ababa,Rio de Janeiro,1083,202,18:55,22:17,False
+Rio de Janeiro,Addis Ababa,1087,821,17:40,07:21,True
+Addis Ababa,Tel Aviv,694,145,08:40,11:05,False
+Tel Aviv,Addis Ababa,702,873,01:55,16:28,False
+Addis Ababa,Jaipur,720,481,13:05,21:06,False
+Jaipur,Addis Ababa,1025,783,09:00,22:03,False
+Addis Ababa,Tunis,497,490,02:35,10:45,False
+Tunis,Addis Ababa,965,150,06:55,09:25,False
+Addis Ababa,Houston,934,632,22:45,09:17,True
+Houston,Addis Ababa,572,677,19:10,06:27,True
+Addis Ababa,Budapest,366,833,01:45,15:38,False
+Budapest,Addis Ababa,738,389,19:40,02:09,True
+Addis Ababa,Seattle,530,202,09:45,13:07,False
+Seattle,Addis Ababa,624,303,04:30,09:33,False
+Addis Ababa,Casablanca,397,90,22:10,23:40,False
+Casablanca,Addis Ababa,363,285,07:50,12:35,False
+Addis Ababa,Mexico City,623,432,18:50,02:02,True
+Mexico City,Addis Ababa,904,305,12:35,17:40,False
+Addis Ababa,Goa,745,107,12:40,14:27,False
+Goa,Addis Ababa,522,797,14:35,03:52,True
+Addis Ababa,Edinburgh,646,365,23:05,05:10,True
+Edinburgh,Addis Ababa,702,778,02:40,15:38,False
+Addis Ababa,Athens,492,437,06:35,13:52,False
+Athens,Addis Ababa,525,304,10:40,15:44,False
+Addis Ababa,Colombo,472,621,15:25,01:46,True
+Colombo,Addis Ababa,854,728,01:05,13:13,False
+Addis Ababa,Johannesburg,1087,671,00:05,11:16,False
+Johannesburg,Addis Ababa,734,191,00:30,03:41,False
+Addis Ababa,Ljubljana,822,237,20:20,00:17,True
+Ljubljana,Addis Ababa,377,192,20:25,23:37,False
+Addis Ababa,Amsterdam,324,286,21:50,02:36,True
+Amsterdam,Addis Ababa,305,199,20:20,23:39,False
+Addis Ababa,Toronto,885,773,13:50,02:43,True
+Toronto,Addis Ababa,818,123,00:15,02:18,False
+Addis Ababa,Riyadh,196,518,18:15,02:53,True
+Riyadh,Addis Ababa,973,561,00:00,09:21,False
+Addis Ababa,Dakar,462,742,13:55,02:17,True
+Dakar,Addis Ababa,575,165,07:30,10:15,False
+Addis Ababa,Brisbane,850,121,03:25,05:26,False
+Brisbane,Addis Ababa,426,406,12:10,18:56,False
+Addis Ababa,Delhi,816,686,02:40,14:06,False
+Delhi,Addis Ababa,142,606,14:25,00:31,True
+Addis Ababa,San Francisco,345,769,13:45,02:34,True
+San Francisco,Addis Ababa,614,733,02:05,14:18,False
+Addis Ababa,Munich,883,173,18:55,21:48,False
+Munich,Addis Ababa,628,423,10:10,17:13,False
+Addis Ababa,Algiers,376,283,07:40,12:23,False
+Algiers,Addis Ababa,809,645,22:00,08:45,True
+Addis Ababa,Osaka,878,898,06:40,21:38,False
+Osaka,Addis Ababa,667,651,23:30,10:21,True
+Addis Ababa,Atlanta,738,332,07:35,13:07,False
+Atlanta,Addis Ababa,288,425,15:50,22:55,False
+Addis Ababa,Lima,392,638,00:25,11:03,False
+Lima,Addis Ababa,383,354,18:30,00:24,True
+Addis Ababa,Karachi,697,404,15:05,21:49,False
+Karachi,Addis Ababa,685,47,00:20,01:07,False
+Addis Ababa,Dhaka,120,250,12:40,16:50,False
+Dhaka,Addis Ababa,949,323,13:30,18:53,False
+Addis Ababa,Amman,503,748,20:40,09:08,True
+Amman,Addis Ababa,758,580,08:05,17:45,False
+Addis Ababa,London,391,347,06:10,11:57,False
+London,Addis Ababa,584,579,18:50,04:29,True
+Addis Ababa,Shanghai,748,811,09:55,23:26,False
+Shanghai,Addis Ababa,919,477,01:15,09:12,False
+Addis Ababa,Barcelona,553,118,14:45,16:43,False
+Barcelona,Addis Ababa,264,653,21:55,08:48,True
+Addis Ababa,Doha,897,703,03:00,14:43,False
+Doha,Addis Ababa,195,754,05:35,18:09,False
+Addis Ababa,Dublin,849,385,23:20,05:45,True
+Dublin,Addis Ababa,494,200,23:20,02:40,True
+Addis Ababa,Melbourne,185,780,10:30,23:30,False
+Melbourne,Addis Ababa,618,308,08:55,14:03,False
+Addis Ababa,Abu Dhabi,731,620,15:35,01:55,True
+Abu Dhabi,Addis Ababa,446,553,15:45,00:58,True
+Addis Ababa,Jakarta,506,200,08:05,11:25,False
+Jakarta,Addis Ababa,799,617,07:55,18:12,False
+Addis Ababa,Zagreb,74,551,00:15,09:26,False
+Zagreb,Addis Ababa,719,77,12:10,13:27,False
+Addis Ababa,Alexandria,369,213,22:55,02:28,True
+Alexandria,Addis Ababa,593,701,10:15,21:56,False
+Addis Ababa,New York,950,456,08:05,15:41,False
+New York,Addis Ababa,492,615,16:50,03:05,True
+Addis Ababa,Vancouver,347,83,16:00,17:23,False
+Vancouver,Addis Ababa,358,440,09:20,16:40,False
+Addis Ababa,Moscow,421,365,14:00,20:05,False
+Moscow,Addis Ababa,404,407,18:20,01:07,True
+Addis Ababa,Ho Chi Minh City,811,787,14:25,03:32,True
+Ho Chi Minh City,Addis Ababa,655,635,23:40,10:15,True
+Addis Ababa,Copenhagen,990,808,04:00,17:28,False
+Copenhagen,Addis Ababa,193,449,17:25,00:54,True
+Budapest,Sydney,944,396,14:20,20:56,False
+Sydney,Budapest,382,504,02:10,10:34,False
+Budapest,Yerevan,907,856,22:55,13:11,True
+Yerevan,Budapest,201,647,10:10,20:57,False
+Budapest,Lagos,905,123,11:30,13:33,False
+Lagos,Budapest,253,555,08:10,17:25,False
+Budapest,Sofia,695,61,17:55,18:56,False
+Sofia,Budapest,353,593,14:05,23:58,False
+Budapest,Mumbai,933,853,03:00,17:13,False
+Mumbai,Budapest,1013,93,04:15,05:48,False
+Budapest,Milan,650,873,21:50,12:23,True
+Milan,Budapest,434,690,18:20,05:50,True
+Budapest,Algiers,137,862,02:15,16:37,False
+Algiers,Budapest,569,691,02:25,13:56,False
+Budapest,Perth,329,155,01:10,03:45,False
+Perth,Budapest,695,617,15:00,01:17,True
+Budapest,Chicago,967,421,05:25,12:26,False
+Chicago,Budapest,381,249,08:35,12:44,False
+Budapest,Accra,210,182,20:20,23:22,False
+Accra,Budapest,752,540,15:00,00:00,True
+Budapest,Moscow,532,119,04:30,06:29,False
+Moscow,Budapest,977,234,07:50,11:44,False
+Budapest,Riyadh,615,851,12:55,03:06,True
+Riyadh,Budapest,819,397,15:25,22:02,False
+Budapest,Vienna,728,609,12:20,22:29,False
+Vienna,Budapest,239,214,19:15,22:49,False
+Budapest,Tokyo,1023,60,01:35,02:35,False
+Tokyo,Budapest,715,572,07:10,16:42,False
+Budapest,Dublin,426,132,08:40,10:52,False
+Dublin,Budapest,888,865,07:45,22:10,False
+Budapest,Dallas,1064,896,11:10,02:06,True
+Dallas,Budapest,454,210,23:55,03:25,True
+Budapest,Rio de Janeiro,669,397,22:55,05:32,True
+Rio de Janeiro,Budapest,919,390,04:45,11:15,False
+Budapest,Ahmedabad,1131,222,17:20,21:02,False
+Ahmedabad,Budapest,571,209,02:00,05:29,False
+Budapest,Tel Aviv,778,268,00:40,05:08,False
+Tel Aviv,Budapest,219,519,19:15,03:54,True
+Budapest,Cape Town,357,855,22:10,12:25,True
+Cape Town,Budapest,411,851,00:10,14:21,False
+Budapest,Copenhagen,843,630,03:40,14:10,False
+Copenhagen,Budapest,315,403,22:50,05:33,True
+Budapest,Abu Dhabi,701,435,10:20,17:35,False
+Abu Dhabi,Budapest,269,360,23:30,05:30,True
+Budapest,Hyderabad,953,840,20:25,10:25,True
+Hyderabad,Budapest,1061,208,22:45,02:13,True
+Budapest,Brussels,529,835,21:45,11:40,True
+Brussels,Budapest,422,864,09:55,00:19,True
+Budapest,Lima,416,735,05:55,18:10,False
+Lima,Budapest,1061,31,12:45,13:16,False
+Budapest,Seattle,398,63,19:15,20:18,False
+Seattle,Budapest,682,684,15:10,02:34,True
+Budapest,Los Angeles,852,369,07:25,13:34,False
+Los Angeles,Budapest,266,357,22:50,04:47,True
+Budapest,Vancouver,967,684,14:00,01:24,True
+Vancouver,Budapest,391,301,22:05,03:06,True
+Budapest,Dubai,367,388,23:00,05:28,True
+Dubai,Budapest,669,79,23:30,00:49,True
+Budapest,Bangkok,725,200,12:25,15:45,False
+Bangkok,Budapest,485,589,15:45,01:34,True
+Budapest,Doha,941,696,05:35,17:11,False
+Doha,Budapest,885,105,09:00,10:45,False
+Budapest,Santiago,370,356,02:25,08:21,False
+Santiago,Budapest,516,204,23:05,02:29,True
+Budapest,Cairo,318,590,19:45,05:35,True
+Cairo,Budapest,786,524,13:50,22:34,False
+Budapest,Kyiv,893,198,05:00,08:18,False
+Kyiv,Budapest,494,133,06:30,08:43,False
+Budapest,Boston,893,743,08:50,21:13,False
+Boston,Budapest,475,318,03:00,08:18,False
+Budapest,Goa,916,432,15:10,22:22,False
+Goa,Budapest,420,85,13:05,14:30,False
+Budapest,Kuala Lumpur,1138,331,06:05,11:36,False
+Kuala Lumpur,Budapest,348,56,20:20,21:16,False
+Budapest,Hong Kong,593,113,09:30,11:23,False
+Hong Kong,Budapest,685,512,02:50,11:22,False
+Budapest,Porto,540,587,11:30,21:17,False
+Porto,Budapest,469,408,01:20,08:08,False
+Budapest,Atlanta,660,480,07:20,15:20,False
+Atlanta,Budapest,190,607,22:50,08:57,True
+Budapest,Istanbul,313,129,17:30,19:39,False
+Istanbul,Budapest,769,804,17:00,06:24,True
+Budapest,Islamabad,713,890,13:40,04:30,True
+Islamabad,Budapest,829,733,07:35,19:48,False
+Budapest,Oslo,332,336,22:00,03:36,True
+Oslo,Budapest,898,544,18:50,03:54,True
+Budapest,Prague,261,665,14:10,01:15,True
+Prague,Budapest,364,201,04:00,07:21,False
+Budapest,Frankfurt,352,463,06:50,14:33,False
+Frankfurt,Budapest,791,181,10:55,13:56,False
+Budapest,Taipei,162,856,12:40,02:56,True
+Taipei,Budapest,781,436,08:40,15:56,False
+Budapest,Munich,362,499,16:30,00:49,True
+Munich,Budapest,550,145,04:45,07:10,False
+Budapest,Beijing,697,632,03:45,14:17,False
+Beijing,Budapest,299,828,17:25,07:13,True
+Budapest,Toronto,516,450,20:35,04:05,True
+Toronto,Budapest,915,615,01:10,11:25,False
+Budapest,Warsaw,535,312,19:45,00:57,True
+Warsaw,Budapest,965,727,01:30,13:37,False
+Budapest,Dakar,878,369,01:55,08:04,False
+Dakar,Budapest,515,516,00:25,09:01,False
+Budapest,Hanoi,1017,867,09:20,23:47,False
+Hanoi,Budapest,603,893,07:10,22:03,False
+Budapest,Mexico City,1037,337,10:20,15:57,False
+Mexico City,Budapest,521,776,06:35,19:31,False
+Budapest,Reykjavik,1101,246,23:35,03:41,True
+Reykjavik,Budapest,769,807,01:40,15:07,False
+Budapest,Jaipur,245,840,09:55,23:55,False
+Jaipur,Budapest,532,548,16:45,01:53,True
+Budapest,San Francisco,325,59,06:00,06:59,False
+San Francisco,Budapest,316,285,01:25,06:10,False
+Budapest,Montreal,393,751,11:35,00:06,True
+Montreal,Budapest,519,547,21:00,06:07,True
+Budapest,Manila,681,277,19:35,00:12,True
+Manila,Budapest,835,211,17:25,20:56,False
+Budapest,Pune,349,382,23:55,06:17,True
+Pune,Budapest,355,122,12:00,14:02,False
+Budapest,Buenos Aires,744,196,07:50,11:06,False
+Buenos Aires,Budapest,848,260,08:50,13:10,False
+Budapest,Denver,585,449,21:00,04:29,True
+Denver,Budapest,273,515,19:00,03:35,True
+Budapest,Wellington,464,259,22:55,03:14,True
+Wellington,Budapest,547,688,12:25,23:53,False
+Budapest,Geneva,419,500,14:20,22:40,False
+Geneva,Budapest,786,723,18:05,06:08,True
+Budapest,Brisbane,764,37,17:50,18:27,False
+Brisbane,Budapest,817,638,09:50,20:28,False
+Budapest,London,575,140,10:20,12:40,False
+London,Budapest,523,685,08:50,20:15,False
+Budapest,Colombo,869,758,06:10,18:48,False
+Colombo,Budapest,956,559,01:45,11:04,False
+Budapest,Jakarta,889,443,21:10,04:33,True
+Jakarta,Budapest,330,768,09:20,22:08,False
+Budapest,Bogota,662,458,23:00,06:38,True
+Bogota,Budapest,1067,627,06:25,16:52,False
+Lisbon,Casablanca,399,211,00:35,04:06,False
+Casablanca,Lisbon,350,310,18:10,23:20,False
+Lisbon,Cape Town,899,531,04:45,13:36,False
+Cape Town,Lisbon,917,474,12:30,20:24,False
+Lisbon,Geneva,444,518,01:40,10:18,False
+Geneva,Lisbon,989,234,00:25,04:19,False
+Lisbon,Nairobi,690,805,00:50,14:15,False
+Nairobi,Lisbon,818,34,07:55,08:29,False
+Lisbon,Osaka,435,382,03:30,09:52,False
+Osaka,Lisbon,808,545,05:05,14:10,False
+Lisbon,Sydney,248,873,09:35,00:08,True
+Sydney,Lisbon,850,775,10:30,23:25,False
+Lisbon,Islamabad,362,733,15:25,03:38,True
+Islamabad,Lisbon,326,798,12:00,01:18,True
+Lisbon,Mexico City,346,263,06:55,11:18,False
+Mexico City,Lisbon,911,52,05:05,05:57,False
+Lisbon,Auckland,797,405,12:50,19:35,False
+Auckland,Lisbon,1112,291,19:00,23:51,False
+Lisbon,Edinburgh,154,638,20:00,06:38,True
+Edinburgh,Lisbon,815,79,13:35,14:54,False
+Lisbon,Santiago,456,419,08:35,15:34,False
+Santiago,Lisbon,311,748,22:50,11:18,True
+Lisbon,Helsinki,213,675,13:50,01:05,True
+Helsinki,Lisbon,994,133,08:45,10:58,False
+Lisbon,Paris,837,650,13:05,23:55,False
+Paris,Lisbon,846,553,09:05,18:18,False
+Lisbon,Perth,412,833,06:45,20:38,False
+Perth,Lisbon,980,234,16:15,20:09,False
+Lisbon,Shanghai,979,396,09:10,15:46,False
+Shanghai,Lisbon,865,70,06:55,08:05,False
+Lisbon,Madrid,508,522,00:00,08:42,False
+Madrid,Lisbon,197,717,18:50,06:47,True
+Lisbon,Oslo,248,535,16:05,01:00,True
+Oslo,Lisbon,841,770,08:50,21:40,False
+Lisbon,Doha,668,266,08:35,13:01,False
+Doha,Lisbon,241,81,01:20,02:41,False
+Lisbon,Porto,1030,398,13:55,20:33,False
+Porto,Lisbon,170,148,00:10,02:38,False
+Lisbon,Istanbul,799,709,10:25,22:14,False
+Istanbul,Lisbon,823,478,23:05,07:03,True
+Lisbon,Warsaw,1059,411,05:05,11:56,False
+Warsaw,Lisbon,692,440,08:30,15:50,False
+Lisbon,Kyiv,754,736,20:10,08:26,True
+Kyiv,Lisbon,215,145,05:05,07:30,False
+Lisbon,Colombo,901,456,18:50,02:26,True
+Colombo,Lisbon,429,478,11:45,19:43,False
+Lisbon,Dhaka,816,59,15:35,16:34,False
+Dhaka,Lisbon,696,145,01:05,03:30,False
+Lisbon,Belgrade,880,297,00:55,05:52,False
+Belgrade,Lisbon,882,724,23:45,11:49,True
+Lisbon,Milan,908,259,16:40,20:59,False
+Milan,Lisbon,815,734,13:50,02:04,True
+Lisbon,Brisbane,550,774,11:50,00:44,True
+Brisbane,Lisbon,903,722,04:40,16:42,False
+Lisbon,Abu Dhabi,110,657,20:10,07:07,True
+Abu Dhabi,Lisbon,783,547,05:05,14:12,False
+Lisbon,Zagreb,717,799,07:25,20:44,False
+Zagreb,Lisbon,360,314,07:40,12:54,False
+Lisbon,Yerevan,643,688,07:05,18:33,False
+Yerevan,Lisbon,797,500,14:05,22:25,False
+Lisbon,Ljubljana,668,540,03:35,12:35,False
+Ljubljana,Lisbon,728,793,03:30,16:43,False
+Lisbon,Moscow,371,452,17:00,00:32,True
+Moscow,Lisbon,298,875,16:40,07:15,True
+Lisbon,Dallas,953,241,10:25,14:26,False
+Dallas,Lisbon,219,875,14:25,05:00,True
+Lisbon,Johannesburg,1077,603,22:50,08:53,True
+Johannesburg,Lisbon,1014,402,03:05,09:47,False
+Lisbon,Los Angeles,837,807,00:25,13:52,False
+Los Angeles,Lisbon,1048,393,17:40,00:13,True
+Lisbon,Dakar,822,412,01:10,08:02,False
+Dakar,Lisbon,402,534,03:20,12:14,False
+Lisbon,Bangkok,346,655,03:30,14:25,False
+Bangkok,Lisbon,615,250,22:25,02:35,True
+Lisbon,Krakow,1037,140,01:50,04:10,False
+Krakow,Lisbon,801,887,14:35,05:22,True
+Lisbon,Montreal,911,704,04:35,16:19,False
+Montreal,Lisbon,617,34,17:30,18:04,False
+Lisbon,Muscat,896,888,16:10,06:58,True
+Muscat,Lisbon,730,738,23:10,11:28,True
+Lisbon,Karachi,610,136,16:30,18:46,False
+Karachi,Lisbon,800,458,08:30,16:08,False
+Lisbon,Pune,582,381,04:10,10:31,False
+Pune,Lisbon,928,452,09:55,17:27,False
+Lisbon,Goa,654,590,20:15,06:05,True
+Goa,Lisbon,412,235,21:25,01:20,True
+Lisbon,Kuala Lumpur,276,718,16:40,04:38,True
+Kuala Lumpur,Lisbon,867,740,22:05,10:25,True
+Lisbon,Rome,697,809,15:45,05:14,True
+Rome,Lisbon,946,614,21:55,08:09,True
+Lisbon,Tbilisi,742,891,13:00,03:51,True
+Tbilisi,Lisbon,171,565,12:10,21:35,False
+Lisbon,Jakarta,764,84,06:20,07:44,False
+Jakarta,Lisbon,936,798,09:50,23:08,False
+Lisbon,Chicago,230,286,22:20,03:06,True
+Chicago,Lisbon,1098,238,01:25,05:23,False
+Lisbon,Tokyo,565,863,19:50,10:13,True
+Tokyo,Lisbon,739,787,23:50,12:57,True
+Lisbon,Baku,569,604,16:55,02:59,True
+Baku,Lisbon,783,324,12:30,17:54,False
+Lisbon,Seattle,1017,456,17:00,00:36,True
+Seattle,Lisbon,939,43,06:45,07:28,False
+Lisbon,Hanoi,618,829,20:55,10:44,True
+Hanoi,Lisbon,901,756,18:40,07:16,True
+Lisbon,Amman,767,786,23:15,12:21,True
+Amman,Lisbon,599,331,21:05,02:36,True
+Lisbon,Jaipur,490,221,03:30,07:11,False
+Jaipur,Lisbon,630,71,17:20,18:31,False
+Lisbon,Lahore,513,163,08:00,10:43,False
+Lahore,Lisbon,606,368,01:10,07:18,False
+Lisbon,Tashkent,687,360,20:45,02:45,True
+Tashkent,Lisbon,881,893,15:45,06:38,True
+Lisbon,Vienna,453,593,22:25,08:18,True
+Vienna,Lisbon,369,568,16:05,01:33,True
+Lisbon,Stockholm,648,835,13:40,03:35,True
+Stockholm,Lisbon,510,579,11:15,20:54,False
+Lisbon,Toronto,898,248,10:25,14:33,False
+Toronto,Lisbon,544,330,15:40,21:10,False
+Lisbon,Brussels,824,873,03:50,18:23,False
+Brussels,Lisbon,629,384,20:45,03:09,True
+Lisbon,Singapore,319,666,21:25,08:31,True
+Singapore,Lisbon,923,420,12:20,19:20,False
+Lisbon,London,935,583,00:40,10:23,False
+London,Lisbon,1029,871,16:40,07:11,True
+Lisbon,Wellington,570,486,09:50,17:56,False
+Wellington,Lisbon,641,227,02:05,05:52,False
+Lisbon,Lagos,1116,201,17:00,20:21,False
+Lagos,Lisbon,224,671,21:50,09:01,True
+Lisbon,San Francisco,485,822,03:15,16:57,False
+San Francisco,Lisbon,1120,580,20:05,05:45,True
+Lisbon,Hyderabad,830,794,00:35,13:49,False
+Hyderabad,Lisbon,408,764,02:05,14:49,False
+Lisbon,Athens,360,85,17:05,18:30,False
+Athens,Lisbon,1007,618,08:30,18:48,False
+Lisbon,Hong Kong,718,427,13:25,20:32,False
+Hong Kong,Lisbon,508,47,17:00,17:47,False
+Lisbon,Frankfurt,819,686,23:45,11:11,True
+Frankfurt,Lisbon,804,76,11:40,12:56,False
+Geneva,Riyadh,356,98,06:55,08:33,False
+Riyadh,Geneva,717,624,11:10,21:34,False
+Geneva,Oslo,841,717,03:20,15:17,False
+Oslo,Geneva,220,664,10:35,21:39,False
+Geneva,Islamabad,542,491,22:45,06:56,True
+Islamabad,Geneva,919,186,11:25,14:31,False
+Geneva,Nairobi,224,468,10:15,18:03,False
+Nairobi,Geneva,499,834,08:25,22:19,False
+Geneva,Helsinki,914,167,15:35,18:22,False
+Helsinki,Geneva,573,486,15:40,23:46,False
+Geneva,Manila,270,141,08:10,10:31,False
+Manila,Geneva,385,581,23:50,09:31,True
+Geneva,Abu Dhabi,832,108,00:40,02:28,False
+Abu Dhabi,Geneva,378,676,18:30,05:46,True
+Geneva,Stockholm,762,817,01:40,15:17,False
+Stockholm,Geneva,882,296,15:50,20:46,False
+Geneva,Algiers,389,823,12:15,01:58,True
+Algiers,Geneva,801,820,04:35,18:15,False
+Geneva,Chicago,618,543,12:25,21:28,False
+Chicago,Geneva,182,544,19:50,04:54,True
+Geneva,Boston,1088,199,04:35,07:54,False
+Boston,Geneva,522,193,18:50,22:03,False
+Geneva,Perth,1050,179,11:00,13:59,False
+Perth,Geneva,1078,254,07:05,11:19,False
+Geneva,Chennai,547,300,01:50,06:50,False
+Chennai,Geneva,764,241,12:35,16:36,False
+Geneva,Mexico City,117,495,20:25,04:40,True
+Mexico City,Geneva,1036,135,20:20,22:35,False
+Geneva,London,943,884,18:40,09:24,True
+London,Geneva,420,613,20:30,06:43,True
+Geneva,Osaka,690,404,16:20,23:04,False
+Osaka,Geneva,542,415,12:25,19:20,False
+Geneva,Brussels,652,866,15:45,06:11,True
+Brussels,Geneva,634,36,14:10,14:46,False
+Geneva,Cairo,391,265,20:20,00:45,True
+Cairo,Geneva,298,246,05:25,09:31,False
+Geneva,Dakar,844,646,21:15,08:01,True
+Dakar,Geneva,1049,454,23:05,06:39,True
+Geneva,Baku,986,523,15:15,23:58,False
+Baku,Geneva,425,634,00:15,10:49,False
+Geneva,Seoul,473,74,18:10,19:24,False
+Seoul,Geneva,956,167,01:45,04:32,False
+Geneva,Ljubljana,192,180,08:10,11:10,False
+Ljubljana,Geneva,753,559,20:00,05:19,True
+Geneva,Sydney,940,766,02:15,15:01,False
+Sydney,Geneva,912,489,15:10,23:19,False
+Geneva,Tel Aviv,1110,254,19:10,23:24,False
+Tel Aviv,Geneva,739,843,19:50,09:53,True
+Geneva,Sofia,405,553,23:50,09:03,True
+Sofia,Geneva,549,380,07:30,13:50,False
+Geneva,Wellington,240,424,00:15,07:19,False
+Wellington,Geneva,780,565,04:45,14:10,False
+Geneva,Melbourne,474,128,19:45,21:53,False
+Melbourne,Geneva,1124,69,16:05,17:14,False
+Geneva,Los Angeles,609,125,19:40,21:45,False
+Los Angeles,Geneva,271,877,16:30,07:07,True
+Geneva,Mumbai,365,409,13:15,20:04,False
+Mumbai,Geneva,738,851,11:45,01:56,True
+Geneva,Beijing,1103,853,03:30,17:43,False
+Beijing,Geneva,554,167,07:05,09:52,False
+Geneva,Shanghai,940,320,13:20,18:40,False
+Shanghai,Geneva,58,223,18:40,22:23,False
+Geneva,Casablanca,585,150,12:50,15:20,False
+Casablanca,Geneva,915,240,13:25,17:25,False
+Geneva,Muscat,426,139,20:45,23:04,False
+Muscat,Geneva,591,289,13:45,18:34,False
+Geneva,Hyderabad,817,404,21:30,04:14,True
+Hyderabad,Geneva,469,803,17:40,07:03,True
+Geneva,Delhi,422,524,17:40,02:24,True
+Delhi,Geneva,466,525,18:25,03:10,True
+Geneva,Singapore,975,822,23:10,12:52,True
+Singapore,Geneva,288,705,14:55,02:40,True
+Geneva,Jakarta,261,195,16:30,19:45,False
+Jakarta,Geneva,677,834,19:55,09:49,True
+Geneva,Tunis,799,730,05:30,17:40,False
+Tunis,Geneva,101,681,04:35,15:56,False
+Geneva,Zagreb,540,644,02:20,13:04,False
+Zagreb,Geneva,469,257,19:00,23:17,False
+Geneva,Johannesburg,648,771,19:50,08:41,True
+Johannesburg,Geneva,372,563,05:50,15:13,False
+Geneva,Dubai,504,536,06:50,15:46,False
+Dubai,Geneva,726,853,06:00,20:13,False
+Geneva,Moscow,924,832,16:55,06:47,True
+Moscow,Geneva,765,267,21:00,01:27,True
+Geneva,Vienna,294,398,05:05,11:43,False
+Vienna,Geneva,1052,312,11:50,17:02,False
+Geneva,Manchester,765,434,06:40,13:54,False
+Manchester,Geneva,839,45,02:40,03:25,False
+Geneva,Zurich,1079,321,18:25,23:46,False
+Zurich,Geneva,1026,385,07:45,14:10,False
+Geneva,Bogota,721,229,18:00,21:49,False
+Bogota,Geneva,437,297,16:05,21:02,False
+Geneva,Tashkent,381,602,09:25,19:27,False
+Tashkent,Geneva,1134,149,08:40,11:09,False
+Geneva,Dhaka,1156,862,08:55,23:17,False
+Dhaka,Geneva,724,483,15:15,23:18,False
+Geneva,Madrid,631,805,21:35,11:00,True
+Madrid,Geneva,324,630,03:20,13:50,False
+Geneva,Lahore,553,99,21:55,23:34,False
+Lahore,Geneva,1030,265,13:25,17:50,False
+Geneva,Prague,602,558,22:20,07:38,True
+Prague,Geneva,391,284,12:50,17:34,False
+Geneva,Rome,1065,796,02:40,15:56,False
+Rome,Geneva,697,212,11:15,14:47,False
+Geneva,Ahmedabad,418,617,23:50,10:07,True
+Ahmedabad,Geneva,662,224,07:55,11:39,False
+Geneva,Krakow,426,277,07:15,11:52,False
+Krakow,Geneva,487,884,04:05,18:49,False
+Geneva,Milan,382,152,19:00,21:32,False
+Milan,Geneva,625,812,15:25,04:57,True
+Geneva,Miami,624,665,18:20,05:25,True
+Miami,Geneva,498,532,08:30,17:22,False
+Geneva,Porto,1113,257,04:00,08:17,False
+Porto,Geneva,1084,568,15:40,01:08,True
+Geneva,Houston,741,63,12:50,13:53,False
+Houston,Geneva,462,824,03:55,17:39,False
+Geneva,Kathmandu,682,560,22:00,07:20,True
+Kathmandu,Geneva,847,42,12:45,13:27,False
+Geneva,Toronto,568,133,19:20,21:33,False
+Toronto,Geneva,745,221,07:20,11:01,False
+Geneva,Tbilisi,852,512,11:10,19:42,False
+Tbilisi,Geneva,591,540,13:55,22:55,False
+Geneva,Copenhagen,617,800,12:20,01:40,True
+Copenhagen,Geneva,526,491,04:45,12:56,False
+Geneva,Dublin,335,732,23:20,11:32,True
+Dublin,Geneva,575,853,13:30,03:43,True
+Geneva,Munich,275,230,15:00,18:50,False
+Munich,Geneva,736,210,04:50,08:20,False
+Geneva,Dallas,757,559,15:20,00:39,True
+Dallas,Geneva,915,286,01:30,06:16,False
+Geneva,Kolkata,840,131,01:15,03:26,False
+Kolkata,Geneva,553,863,20:05,10:28,True
+Geneva,Bucharest,983,490,08:25,16:35,False
+Bucharest,Geneva,908,398,08:25,15:03,False
+Geneva,Colombo,533,50,11:50,12:40,False
+Colombo,Geneva,548,650,18:50,05:40,True
